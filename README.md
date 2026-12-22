@@ -57,6 +57,3 @@ Two stress cases and one case per rosette type. See [docs/VALIDATION.md](docs/VA
     docs/VALIDATION.md   hand calculations
 
 Inside `index.html` the code is in separate script blocks: calculations (`Mechanics`), validation cases, then the interface.
-
-## AI assistance
-Developed with AI assistance, as the exercise permits.
