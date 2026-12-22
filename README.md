@@ -1,8 +1,8 @@
 # 2D Stress and Strain Rosette Analyser
 
-EMT 5203 Experimental Stress Analysis, practical exercise. A static web application (HTML, CSS, JavaScript, SVG) with no dependencies or build step.
+EMT 5203 Experimental Stress Analysis, practical exercise. A static web application (HTML, CSS, JavaScript, SVG) in a single file, with no dependencies or build step.
 
-**Live application:** `https://<username>.github.io/<repository>/`
+**Live application:** https://kaelokun.github.io/Strain-rosette-Analysis-/
 
 ## Features
 - Plane stress transformation: principal stresses and directions, maximum in-plane and absolute shear, stresses on any plane
@@ -11,7 +11,7 @@ EMT 5203 Experimental Stress Analysis, practical exercise. A static web applicat
 - Built-in validation table
 
 ## Run
-Open `index.html` in a browser. Tests (needs Node): `node tests/test.js`
+Open the live link, or download `index.html` and open it in a browser. The Validation tab compares the results with the hand calculations.
 
 ## Sign conventions and units
 - Tension/extension positive. Positive τxy acts in +y on the +x face.
@@ -52,12 +52,11 @@ Small strains; homogeneous, isotropic, linear-elastic material; plane stress at 
 Two stress cases and one case per rosette type. See [docs/VALIDATION.md](docs/VALIDATION.md).
 
 ## Files
-    index.html           page layout
-    css/style.css        styling
-    js/mechanics.js      calculations (no DOM code)
-    js/app.js            interface and SVG drawings
-    js/cases.js          validation inputs and expected values
-    tests/test.js        automated checks
+    index.html           page layout, styling, calculations, SVG drawings and validation cases
+    README.md            equations, assumptions and sign conventions
+    docs/VALIDATION.md   hand calculations
+
+Inside `index.html` the code is in separate script blocks: calculations (`Mechanics`), validation cases, then the interface.
 
 ## AI assistance
 Developed with AI assistance, as the exercise permits.
