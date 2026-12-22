@@ -1,6 +1,6 @@
 # Validation: hand calculations
 
-Pass criterion: |hand − application| ≤ 0.001 in the unit shown. The "Application" column is what the Validation tab and `node tests/test.js` compute.
+Pass criterion: |hand − application| ≤ 0.001 in the unit shown. The "Application" column is what the Validation tab computes.
 
 ## S1: σx = 80, σy = −40, τxy = 25 MPa, θ = 30°
 
